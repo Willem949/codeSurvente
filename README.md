@@ -1,6 +1,6 @@
 # Flash Sale — moteur de réservation sous forte concurrence
 
-Projet perso pour comprendre ce qui se passe quand 10 000 personnes essaient de réserver 500 places en même temps.
+Projet Lab'Innov chez Aubay Solutec, pour comprendre ce qui se passe quand 10 000 personnes essaient de réserver 500 places en même temps.
 
 Le but : ne jamais vendre plus de places qu'il n'y en a, rester rapide, et que ça tienne avec plusieurs instances de l'appli. J'avance étape par étape : d'abord un test qui reproduit le problème, ensuite la correction, et je compare les solutions avec des mesures.
 
